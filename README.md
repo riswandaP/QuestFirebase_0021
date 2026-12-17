@@ -4,8 +4,8 @@ Aplikasi Android **CRUD Data Siswa** menggunakan **Jetpack Compose**, arsitektur
 
 | | |
 |---|---|
-| Nama | _(isi nama lengkap)_ |
-| NIM | _(isi NIM)_ |
+| Nama | _Muhammad Riswanda Putra Nugraha_ |
+| NIM | _20240140021_ |
 | Mata kuliah | Pemrograman Aplikasi Mobile (PAM) |
 | Package | `com.example.p14` |
 | Firebase project | `p14pam` |
