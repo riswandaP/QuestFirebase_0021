@@ -79,49 +79,48 @@ Koleksi `siswa`, ID dokumen = nilai field `id`:
 
 ## Screenshot hasil running dan operasi
 
-> Semua gambar disimpan di folder [`docs/screenshots`](docs/screenshots).
-
 ### 1. Firebase Console
+DATA SISWA KOSONG:
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 202459" src="https://github.com/user-attachments/assets/4d222753-72fc-4882-ad78-0d5ff889e496" />
+DATA SISWA TERISI:
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 203159" src="https://github.com/user-attachments/assets/40d68a31-072c-40a1-bb77-62c7db870f05" />
 
-| Firestore sebelum ada data | Firestore setelah tambah data |
-|---|---|
-| ![Firestore awal](docs/screenshots/01-firestore-awal.png) | ![Firestore setelah tambah](docs/screenshots/06-firestore-setelah-tambah.png) |
 
 ### 2. Halaman Home (daftar siswa)
+HOME KOSONG:
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 202935" src="https://github.com/user-attachments/assets/bfe4437a-4e9e-4d24-93c1-39ff67949fb0" />
+HOME TERISI:
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 203112" src="https://github.com/user-attachments/assets/9c66c9fd-0149-46ca-bd79-b8fab12dab3b" />
 
-| Home kosong | Home setelah ada data |
-|---|---|
-| ![Home kosong](docs/screenshots/02-home-kosong.png) | ![Home berisi](docs/screenshots/05-home-setelah-tambah.png) |
 
 ### 3. Operasi Tambah (Create)
-
-| Form kosong (tombol nonaktif) | Form terisi |
-|---|---|
-| ![Entry kosong](docs/screenshots/03-entry-kosong.png) | ![Entry terisi](docs/screenshots/04-entry-terisi.png) |
+FORM BELUM TERISI
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 202959" src="https://github.com/user-attachments/assets/5b2ef97a-5983-49d3-9394-c19b38882d97" />
+FORM SUDAH TERISI
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 203040" src="https://github.com/user-attachments/assets/a7e92073-c286-4ca8-bbf4-909b126c6ff5" />
 
 ### 4. Halaman Detail (Read)
 
-![Detail](docs/screenshots/07-detail.png)
+<img width="1918" height="1079" alt="Screenshot 2026-12-17 203233" src="https://github.com/user-attachments/assets/c2fa4645-7cce-44d5-9508-7c7dce3bacee" />
 
 ### 5. Operasi Edit (Update)
+FORM EDIT DATA LAMA:
+<img width="1918" height="1079" alt="Screenshot 2026-12-17 203314" src="https://github.com/user-attachments/assets/985a9981-dd30-40ac-85b9-6503ce62ca60" />
+DATA BARU:
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 203412" src="https://github.com/user-attachments/assets/0388913b-bd4b-45c7-8f6e-366d4d66096f" />
 
-| Form edit (data lama) | Setelah diubah |
-|---|---|
-| ![Edit](docs/screenshots/08-edit-form.png) | ![Detail setelah edit](docs/screenshots/09-detail-setelah-edit.png) |
+FIRESTORE SETELAH DATA BARU:
+<img width="1917" height="1079" alt="Screenshot 2026-12-17 203426" src="https://github.com/user-attachments/assets/4306e327-8a13-403b-aa4e-4572913771a8" />
 
-![Firestore setelah edit](docs/screenshots/10-firestore-setelah-edit.png)
 
 ### 6. Operasi Hapus (Delete)
+DIALOG KONFIRMASI:
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 203514" src="https://github.com/user-attachments/assets/9846fdae-eaaa-4b59-add6-9b4e0bc3ffd3" />
+HALAMAN SETELAH HAPUS:
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 203526" src="https://github.com/user-attachments/assets/7c1c46cb-520e-4826-af4e-bf8df47ab83f" />
 
-| Dialog konfirmasi | Home setelah hapus |
-|---|---|
-| ![Dialog hapus](docs/screenshots/11-dialog-hapus.png) | ![Home setelah hapus](docs/screenshots/12-home-setelah-hapus.png) |
-
-![Firestore setelah hapus](docs/screenshots/13-firestore-setelah-hapus.png)
-
-### 7. Kondisi gagal memuat (opsional)
-
-![Error](docs/screenshots/14-error-coba-lagi.png)
+FIRESTORE SETELAH DI HAPUS:
+<img width="1919" height="1079" alt="Screenshot 2026-12-17 203622" src="https://github.com/user-attachments/assets/ca929bb0-6c78-4c16-9ae0-1efeee6795d5" />
 
 ## Catatan
 
