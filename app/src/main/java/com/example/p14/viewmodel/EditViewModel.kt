@@ -57,7 +57,7 @@ class EditViewModel(
 
     /** Mengembalikan true bila perubahan berhasil disimpan. */
     suspend fun editSiswa(): Boolean {
-        if (!validasiInput()) return false
+        if (!validasiInput() || uiStateSiswa.detailSiswa.id == 0L) return false
         return try {
             repositorySiswa.editSatuSiswa(uiStateSiswa.detailSiswa.toDataSiswa())
             true
